@@ -6,13 +6,9 @@ Repositori ini berisi proyek Tugas Besar mata kuliah **Algoritma & Pemrograman**
 
 ## Anggota Kelompok 8
 
-* **[Nama Anggota 1]** — `[NIM]`
-* **[Nama Anggota 2]** — `[NIM]`
-* **[Nama Anggota 3]** — `[NIM]`
-*(Silakan lengkapi nama dan NIM anggota kelompok di bagian ini)*
-
----
-
+* **Muhammad Fadly Ar Rahman** — `109022600013`
+* **Faozuna Lutfan Prayogi** — `109022600066`
+  
 ## Fitur Utama
 
 * **Antarmuka Grafis Interaktif (SDL2)**: Navigasi berbasis *state machine* (*Menu Utama*, *Input Nama*, *Pilih Level*, *Bermain*, *Selesai*, *Leaderboard*, dan *Cari Data Pemain*).
